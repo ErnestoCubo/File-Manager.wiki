@@ -13,3 +13,4 @@ Once this change has been made correctly, the program can be compiled and its ba
 > L-> list files in test dir directory.<br/>
 > U-> Write to the server in the dir directory tests a new file.<br/>
 > D-> download the desired file from test dir.
+> S->Exit
