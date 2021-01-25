@@ -2,7 +2,7 @@ Welcome to the File-Manager wiki!
 
 # IMPORTANT
 
-For the program to work correctly it is necessary to change the ip that appears in the instruction of line 4 
+For the program to work correctly it is necessary to change the ip that appears in the instruction of line 4 <br/>
 `socket = initClient ("10.0.5.4", 8081);`<br/>
 of the server.cpp file.<br/>
 
